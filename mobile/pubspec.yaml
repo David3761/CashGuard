@@ -36,7 +36,7 @@ dependencies:
   collection: ^1.19.1
 
   # Packages for checking the internet connection
-  connectivity_plus: ^7.3.1
+  connectivity_plus: ^7.3.2
 
   # Database ORM
   drift: ^2.35.2
@@ -66,14 +66,14 @@ dependencies:
     sdk: flutter
 
   # The main package for state management
-  flutter_riverpod: ^3.4.3
+  flutter_riverpod: ^3.5.0
 
   # A package for storing secrets (e.g.: the AES key) in the platform's
   # keystore: the Keychain on iOS and the Android Keystore on Android.
   flutter_secure_storage: ^11.2.0
 
   # A package for displaying toasts.
-  fluttertoast: ^10.0.2
+  fluttertoast: ^10.0.3
 
   go_router: ^18.0.2
 
@@ -81,7 +81,7 @@ dependencies:
   http: ^1.6.0
   http_parser: ^4.1.2
 
-  internet_connection_checker_plus: ^3.1.2
+  internet_connection_checker_plus: ^3.1.3
 
   # A package for retrieving the current/default locale
   intl: ^0.20.2
@@ -127,7 +127,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  json_serializable: ^6.14.1
+  json_serializable: ^6.15.2
 
   # The riverpod's generator
   riverpod_generator: ^4.0.9
