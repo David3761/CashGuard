@@ -36,10 +36,10 @@ dependencies:
   collection: ^1.19.1
 
   # Packages for checking the internet connection
-  connectivity_plus: ^7.3.1
+  connectivity_plus: ^7.3.2
 
   # Database ORM
-  drift: ^2.35.2
+  drift: ^2.36.0
   drift_flutter: ^0.3.1
 
   # Encryption algorithms package (e.g.: AES)
@@ -73,15 +73,15 @@ dependencies:
   flutter_secure_storage: ^11.2.0
 
   # A package for displaying toasts.
-  fluttertoast: ^10.0.2
+  fluttertoast: ^10.0.3
 
-  go_router: ^18.0.2
+  go_router: ^18.2.1
 
   # Packages for doing requests and inspecting them on the device (alice)
-  http: ^1.6.0
-  http_parser: ^4.1.2
+  http: ^1.7.0
+  http_parser: ^4.1.3
 
-  internet_connection_checker_plus: ^3.1.2
+  internet_connection_checker_plus: ^3.1.3
 
   # A package for retrieving the current/default locale
   intl: ^0.20.2
@@ -94,7 +94,7 @@ dependencies:
   path: ^1.9.1
 
   # Flutter packages for finding commonly used locations on the filesystem and path manipulation
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
 
   # The riverpod's annotation processor
   riverpod_annotation: ^4.0.7
@@ -111,7 +111,7 @@ dev_dependencies:
   # Packages for generating code. These are used by various packages that need to automatically
   # generate code based on a/multiple configuration file(s).
 
-  build_runner: ^2.16.2
+  build_runner: ^2.17.2
 
   chopper_generator: ^8.7.1
 
